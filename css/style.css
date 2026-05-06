@@ -1,0 +1,323 @@
+body{ 
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 10px;
+
+}
+
+.grid-item{
+    display: grid;
+    border: 1px solid black;
+    justify-items: center;
+    align-items: center;
+}
+
+.menu{
+    display: grid;
+    grid-template-columns: repeat(2, 180px);
+    grid-template-rows: repeat(1, auto);
+
+}
+
+.logo{
+    width: 50px;
+    height: 50px;
+    background-color: chocolate;
+    clip-path: circle(50% at 50% 50%);
+}
+
+.hamburgermenu{
+    width: 50px;
+    height: 50px;
+    background-color: chocolate;
+    clip-path: polygon(75% 0%, 100% 50%, 75% 100%, 0% 100%, 25% 50%, 0% 0%);
+    justify-self: end;
+}
+
+.page-menu{
+    display: none;
+}
+
+.star{
+    width: 300px;
+    height: 300px;
+    background-color: aquamarine;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.profile{
+    display: none;
+}
+
+
+.main{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(4, auto);
+    gap: 20px;
+}
+
+.frame{
+    width: 300px;
+    height: 300px;
+    background-color: blueviolet;
+    clip-path: polygon(0% 0%, 0% 100%, 25% 100%, 25% 25%, 75% 25%, 75% 75%, 25% 75%, 25% 100%, 100% 100%, 100% 0%);
+}
+
+.bevel{
+    width: 200px;
+    height: 200px;
+    margin-top: 20px;
+    background-color: chartreuse;
+    clip-path: polygon(20% 0%, 80% 0%, 100% 20%, 100% 80%, 80% 100%, 20% 100%, 0% 80%, 0% 20%);
+}
+
+.message{
+    width: 300px;
+    height: 300px;
+    background-color: coral;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%);
+}
+
+.contact-form{
+    display: none;
+}
+
+.socialmedia div{
+    display: inline-block;
+    width: 90px;
+    height: 90px;
+    background-color: darkmagenta;
+    clip-path: circle(50% at 50% 50%);
+}
+
+.gallery{
+    display: none;
+}
+
+
+@media (min-width: 600px) and (max-width: 1024px){
+    body{
+        background-color: rgb(255, 254, 253)
+        }
+    .container{
+        width: 100%;
+    }
+
+    .menu{
+        width: 100%;
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .hamburgermenu{
+        display: none;
+    }
+
+    .page-menu{
+        display: block;
+        list-style: none;
+        justify-self: end;
+        margin-right: 20px;
+    }
+
+    .page-menu li{
+        display: inline-block;
+        text-transform: uppercase;
+    }
+
+    .star{
+        justify-self: start;
+    }
+
+    .profile{
+    display: none;
+    }
+
+    .frame{
+        display: none;
+    }
+
+    .gallery{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, auto);
+        gap: 20px;
+    }
+
+    .gallery-image{
+        width: 377px;
+        height: 230px;
+        background-color: cadetblue;
+        clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 63% 75%, 13% 75%, 0 61%);
+    }
+
+    .bevel{
+        width: 400px;
+        height: 300px;
+        margin-top: 20px;
+    }
+
+    .message{
+        display: none;
+    }
+
+    .contact-form{
+        display: block;
+        width: 600px;
+        height: 400px;
+        background-color: darksalmon;
+        justify-self: center;
+        clip-path: inset(25% 0 15% 0);
+    }
+
+    .socialmedia{
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+    }
+
+@media (min-width: 1025px){
+        .container{
+        width: 100%;
+    }
+
+    .menu{
+        width: 100%;
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .hamburgermenu{
+        display: none;
+    }
+
+    .page-menu{
+        display: block;
+        list-style: none;
+        justify-self: end;
+        margin-right: 20px;
+    }
+
+    .page-menu li{
+        display: inline-block;
+        text-transform: uppercase;
+    }
+
+    .star{
+        display: none;
+    }
+
+    .profile {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 20px;
+
+    width: 100%;
+    justify-self: stretch;
+    }
+
+    .profile-left,
+    .profile-right {
+    display: grid;
+    width: 100%;
+    }
+
+    .star-desktop {
+    width: 300px;
+    height: 300px;
+    background-color: aquamarine;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    justify-self: start;
+    }
+
+    .button-myworks {
+    width: 200px;
+    height: 100px;
+    background-color: burlywood;
+    clip-path: inset(59% 0 15% 0);
+    justify-self: start;
+    }
+
+    .button-home {
+    width: 50px;
+    height: 50px;
+    background-color: cyan;
+    margin-top: 150px;
+    clip-path: polygon(50% 0, 100% 50%, 100% 100%, 0 100%, 0% 50%);
+    justify-self: end;
+    }
+
+    .frame{
+        display: none;
+    }
+
+    .gallery{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, auto);
+        gap: 20px;
+    }
+
+    .gallery-image{
+        width: 377px;
+        height: 230px;
+        background-color: cadetblue;
+        clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 63% 75%, 13% 75%, 0 61%);
+    }
+
+    .bevel{
+        width: 1200px;
+        height: 400px;
+        margin-top: 20px;
+    }
+
+
+    .contact-social {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        align-items: stretch;
+    }
+
+    .contact {
+        display: grid;
+        justify-items: start;
+        align-items: start;
+    }
+
+    .message {
+        display: none;
+    }
+
+    .contact-form {
+        display: block;
+        width: 600px;
+        max-width: 100%;
+        height: 500px;
+        background-color: darksalmon;
+        clip-path: inset(25% 0 15% 0);
+        justify-self: start;
+        margin-left: 50px;
+    }
+
+    .socialmedia {
+        width: 100%;
+        display: flex;
+        gap: 20px;
+        justify-content: flex-start;
+        align-items: flex-end;
+        align-self: stretch;
+        margin-bottom: 80px;
+    }
+}    
+
+
